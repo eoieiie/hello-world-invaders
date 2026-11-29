@@ -21,6 +21,7 @@ Save files are created next to the JAR. Keep that folder when upgrading so that 
 | --- | --- |
 | Main menu | Up/Down or W/S to browse, Space or Enter to select |
 | Gameplay | Arrow keys or WASD to move, Space to fire, 1–3 to use stored items, P to pause or resume |
+| Pause menu | Up/Down or W/S to browse Resume, Restart, and Quit to menu, Space to select |
 | Game over and run summary | Press Space to skip the game-over animation. On the summary, Space reveals unfinished totals, and a later press starts a new run. Esc returns to the menu. |
 | Achievements | Left/Right to change page, Up/Down to browse, F to toggle locked-only view, Esc to return |
 
